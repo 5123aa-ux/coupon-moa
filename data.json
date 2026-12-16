@@ -1,0 +1,212 @@
+{
+ "updated": "2026-12-16",
+ "categories": [
+  {
+   "id": "all",
+   "name": "전체"
+  },
+  {
+   "id": "mall",
+   "name": "종합몰"
+  },
+  {
+   "id": "fashion",
+   "name": "패션"
+  },
+  {
+   "id": "beauty",
+   "name": "뷰티"
+  },
+  {
+   "id": "food",
+   "name": "식품·장보기"
+  },
+  {
+   "id": "living",
+   "name": "리빙"
+  },
+  {
+   "id": "tv",
+   "name": "홈쇼핑·면세"
+  }
+ ],
+ "stores": [
+  {
+   "id": "coupang",
+   "name": "쿠팡",
+   "cat": "mall",
+   "color": "#e52528",
+   "web": "https://www.coupang.com",
+   "android": "com.coupang.mobile",
+   "aff": "",
+   "note": "상단 메뉴 '이벤트/쿠폰'",
+   "page": "home"
+  },
+  {
+   "id": "gmarket",
+   "name": "G마켓",
+   "cat": "mall",
+   "color": "#00a650",
+   "web": "https://www.gmarket.co.kr",
+   "android": "com.ebay.kr.gmarket",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "auction",
+   "name": "옥션",
+   "cat": "mall",
+   "color": "#e8262c",
+   "web": "https://www.auction.co.kr",
+   "android": "com.ebay.kr.auction",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "11st",
+   "name": "11번가",
+   "cat": "mall",
+   "color": "#ff0038",
+   "web": "https://www.11st.co.kr",
+   "android": "com.elevenst",
+   "aff": "",
+   "note": "매달 '월간 십일절'",
+   "page": "home"
+  },
+  {
+   "id": "ssg",
+   "name": "SSG.COM",
+   "cat": "mall",
+   "color": "#ff5a2e",
+   "web": "https://www.ssg.com/event/eventMain.ssg",
+   "android": "kr.co.ssg",
+   "aff": "",
+   "note": "이벤트 모음 페이지",
+   "page": "event"
+  },
+  {
+   "id": "shinsegaemall",
+   "name": "신세계몰",
+   "cat": "mall",
+   "color": "#7a1f3d",
+   "web": "https://shinsegaemall.ssg.com/page/pc/plan_index.ssg",
+   "android": "com.shinsegae.mobile.froyo",
+   "aff": "",
+   "note": "기획전 모음 페이지",
+   "page": "event"
+  },
+  {
+   "id": "musinsa",
+   "name": "무신사",
+   "cat": "fashion",
+   "color": "#111111",
+   "web": "https://www.musinsa.com",
+   "android": "com.musinsa.store",
+   "aff": "",
+   "note": "쿠폰 등록은 앱에서만",
+   "page": "home"
+  },
+  {
+   "id": "29cm",
+   "name": "29CM",
+   "cat": "fashion",
+   "color": "#222222",
+   "web": "https://www.29cm.co.kr",
+   "android": "com.the29cm.app29cm",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "zigzag",
+   "name": "지그재그",
+   "cat": "fashion",
+   "color": "#ff4dab",
+   "web": "https://zigzag.kr",
+   "android": "com.croquis.zigzag",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "ably",
+   "name": "에이블리",
+   "cat": "fashion",
+   "color": "#ff5a5f",
+   "web": "https://m.a-bly.com",
+   "android": "com.banhala.android",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "oliveyoung",
+   "name": "올리브영",
+   "cat": "beauty",
+   "color": "#9bce26",
+   "web": "https://www.oliveyoung.co.kr/store/main/getEventList.do",
+   "android": "com.oliveyoung",
+   "aff": "",
+   "note": "이벤트 목록 페이지",
+   "page": "event"
+  },
+  {
+   "id": "kurly",
+   "name": "컬리",
+   "cat": "food",
+   "color": "#5f0080",
+   "web": "https://www.kurly.com",
+   "android": "com.dbs.kurly.m2",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "ohou",
+   "name": "오늘의집",
+   "cat": "living",
+   "color": "#35c5f0",
+   "web": "https://ohou.se",
+   "android": "net.bucketplace",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "hmall",
+   "name": "현대H몰",
+   "cat": "tv",
+   "color": "#00837a",
+   "web": "https://www.hmall.com",
+   "android": "com.hmallapp",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "cjonstyle",
+   "name": "CJ온스타일",
+   "cat": "tv",
+   "color": "#6d3bff",
+   "web": "https://www.cjonstyle.com",
+   "android": "com.cjoshppingphone",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  },
+  {
+   "id": "lottedfs",
+   "name": "롯데면세점",
+   "cat": "tv",
+   "color": "#d6001c",
+   "web": "https://kor.lottedfs.com",
+   "android": "com.lotte.lottedutyfree",
+   "aff": "",
+   "note": "",
+   "page": "home"
+  }
+ ],
+ "promos": []
+}

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>쿠폰모아 · 쇼핑몰 이벤트·쿠폰 한눈에</title>
+<meta name="description" content="쿠팡, G마켓, 11번가, 무신사, 올리브영 등 쇼핑몰의 이벤트와 프로모션 페이지를 카테고리별로 모아 보여 드려요. 앱이 있으면 앱으로, 없으면 웹으로 바로 열려요.">
+<meta name="theme-color" content="#ff4d2e">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="icon.svg">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#121110);--card:light-dark(#fff,#1d1b19);--ink:light-dark(#191714,#f3efe8);--mute:light-dark(#6e675e,#a59d92);--line:light-dark(#e6dfd4,#34302b);--soft:light-dark(#efe9df,#262320);--red:#ff4d2e;--yel:#ffd43b}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
+.wrap{max-width:960px;margin:0 auto;padding:0 16px}
+header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;gap:10px;height:60px}
+.mark{width:36px;height:36px;border-radius:11px;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
+h1{font-size:21px;font-weight:900;margin:0;letter-spacing:-.02em}
+h1 small{font-size:13px;font-weight:600;color:var(--mute);margin-left:6px;letter-spacing:0}
+.hero{margin:18px 0 8px;border-radius:24px;background:var(--red);color:#fff;padding:22px 22px 20px;position:relative;overflow:hidden}
+.hero h2{margin:0 0 6px;font-size:24px;line-height:1.3;font-weight:900;letter-spacing:-.02em}
+.hero p{margin:0;font-size:15px;opacity:.92;max-width:34em}
+.hero .how{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.hero .how span{background:rgba(255,255,255,.18);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:700}
+.hero .how span.y{background:var(--yel);color:#191714}
+.search{display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 14px;height:50px;margin:16px 0 10px}
+.search input{flex:1;border:0;background:none;color:inherit;font:inherit;outline:none;min-width:0}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 0 10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips button{flex:none;height:38px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:999px;padding:0 15px;font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.sh{display:flex;align-items:baseline;gap:8px;margin:18px 0 10px}
+.sh h3{margin:0;font-size:19px;font-weight:900}
+.sh .n{color:var(--mute);font-weight:700;font-size:14px}
+.promos{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:10px}
+.pr{display:flex;gap:12px;align-items:center;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px 14px;color:inherit;font:inherit;cursor:pointer}
+.pr b{display:block;font-size:13px;color:var(--mute);font-weight:700}
+.pr strong{display:block;font-size:16px;line-height:1.35}
+.pr em{display:block;font-style:normal;font-size:13px;color:var(--red);font-weight:700;margin-top:2px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}
+.st{display:flex;flex-direction:column;gap:10px;align-items:flex-start;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;color:inherit;font:inherit;cursor:pointer;min-height:132px}
+.st:active,.pr:active{transform:scale(.98)}
+.st strong{font-size:17px;font-weight:800}
+.st small{color:var(--mute);font-size:12.5px;line-height:1.4}
+.st .go{margin-top:auto;font-size:13px;font-weight:800;color:var(--red)}
+.lg{width:42px;height:42px;border-radius:13px;display:grid;place-items:center;color:#fff;font-weight:900;font-size:18px;flex:none;background:var(--c)}
+.tag{display:inline-block;font-size:11px;font-weight:800;border-radius:6px;padding:1px 7px;background:var(--soft);color:var(--mute);margin-left:4px;vertical-align:2px}
+.empty{color:var(--mute);padding:20px 0}
+footer{color:var(--mute);font-size:13px;padding:28px 0 60px;line-height:1.6}
+footer p{margin:0 0 6px}
+#toast{position:fixed;left:50%;bottom:max(24px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);border-radius:14px;padding:10px 16px;font-size:15px;display:none;z-index:9;max-width:calc(100vw - 32px)}
+#toast.on{display:block}
+@media(prefers-reduced-motion:no-preference){.st,.pr{transition:transform .1s}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+  <span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6Z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/></svg></span>
+  <h1>쿠폰모아<small>쇼핑몰 이벤트 한눈에</small></h1>
+</div></header>
+
+<main class="wrap">
+  <section class="hero">
+    <h2>쇼핑몰 이벤트·쿠폰,<br>여기서 한 번에 찾아가요</h2>
+    <p>카테고리별로 모아 둔 쇼핑몰 이벤트 페이지를 누르면 바로 열려요.</p>
+    <div class="how"><span class="y">앱이 있으면 앱으로</span><span>없으면 웹사이트로</span></div>
+  </section>
+
+  <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="q" type="search" placeholder="쇼핑몰, 이벤트 검색" autocomplete="off" aria-label="검색"></label>
+  <div class="chips" id="cats" role="toolbar" aria-label="카테고리"></div>
+
+  <section id="promoSec" hidden>
+    <div class="sh"><h3>진행 중인 프로모션</h3><span class="n" id="promoN"></span></div>
+    <div class="promos" id="promos"></div>
+  </section>
+
+  <section>
+    <div class="sh"><h3>쇼핑몰 이벤트 페이지</h3><span class="n" id="storeN"></span></div>
+    <div class="grid" id="stores"><p class="empty">불러오는 중…</p></div>
+  </section>
+
+  <footer>
+    <p>쿠폰모아는 각 쇼핑몰과 제휴 관계가 아니에요. 이벤트와 혜택은 쇼핑몰 사정에 따라 바뀌거나 끝날 수 있으니, 열린 페이지에서 조건을 꼭 확인하세요.</p>
+    <p id="affNote" hidden>일부 링크는 제휴 링크예요. 이 링크로 구매하면 쿠폰모아가 수수료를 받을 수 있지만, 구매 가격은 같아요.</p>
+    <p id="updated"></p>
+  </footer>
+</main>
+<div id="toast" role="status"></div>
+
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const https=u=>{try{const x=new URL(u);return x.protocol==="https:"?x.href:""}catch(e){return""}};
+let DATA={categories:[],stores:[],promos:[]},cat="all";
+
+/* where a tap goes: the affiliate link once there is one, else the official page */
+const targetOf=o=>https(o.aff)||https(o.web||o.url);
+const isAndroid=/Android/i.test(navigator.userAgent);
+
+/* Open the shopping app if it is installed, else the website.
+   Android: an intent with the app's package and a web fallback (Chrome and most in-app browsers).
+   iPhone/iPad: the https link itself; iOS opens the app through its universal link when installed.
+   Desktop: the website. */
+function openLink(url,pkg){
+  if(!url)return;
+  if(isAndroid&&pkg&&/^[\w.]+$/.test(pkg)){
+    const u=new URL(url);
+    location.href=`intent://${u.host}${u.pathname}${u.search}#Intent;scheme=https;package=${pkg};S.browser_fallback_url=${encodeURIComponent(url)};end`;
+    return;
+  }
+  const w=window.open(url,"_blank","noopener");
+  if(!w)location.href=url;
+}
+
+const store=id=>DATA.stores.find(s=>s.id===id);
+const logo=s=>`<span class="lg" style="--c:${/^#[0-9a-f]{3,8}$/i.test(s?.color||"")?s.color:"#6b665c"}" aria-hidden="true">${esc(Array.from(String(s?.name||"?"))[0])}</span>`;
+const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
+const live=p=>(!p.start||p.start.slice(0,10)<=today())&&(!p.end||p.end>=today());
+const md=s=>s?Number(s.slice(5,7))+"/"+Number(s.slice(8,10)):"";
+
+function render(){
+  const q=$("q").value.trim().toLowerCase();
+  $("cats").innerHTML=DATA.categories.map(c=>`<button type="button" data-cat="${esc(c.id)}" aria-pressed="${cat===c.id}">${esc(c.name)}</button>`).join("");
+  const inCat=s=>cat==="all"||s?.cat===cat;
+  const hit=(...xs)=>!q||xs.join(" ").toLowerCase().includes(q);
+
+  const promos=DATA.promos.filter(p=>live(p)&&targetOf(p)&&inCat(store(p.store))&&hit(p.title,p.memo,store(p.store)?.name));
+  promos.sort((a,b)=>String(a.end||"9").localeCompare(String(b.end||"9")));
+  $("promoSec").hidden=!promos.length;$("promoN").textContent=promos.length?promos.length+"개":"";
+  $("promos").innerHTML=promos.map(p=>{const s=store(p.store);return `<button type="button" class="pr" data-promo="${esc(p.id)}">${logo(s)}<span><b>${esc(s?.name||"")}${https(p.aff)?'<span class="tag">제휴</span>':""}</b><strong>${esc(p.title)}</strong>${p.end?`<em>${esc(md(p.end))}까지</em>`:""}</span></button>`}).join("");
+
+  const stores=DATA.stores.filter(s=>targetOf(s)&&inCat(s)&&hit(s.name,s.note,(DATA.categories.find(c=>c.id===s.cat)||{}).name));
+  $("storeN").textContent=stores.length+"곳";
+  $("stores").innerHTML=stores.length?stores.map(s=>`<button type="button" class="st" data-store="${esc(s.id)}">${logo(s)}<span><strong>${esc(s.name)}</strong>${https(s.aff)?'<span class="tag">제휴</span>':""}<br><small>${esc(s.note||(DATA.categories.find(c=>c.id===s.cat)||{}).name||"")}</small></span><span class="go">${s.page==="event"?"이벤트 보기":"공식 사이트 열기"} ↗</span></button>`).join(""):`<p class="empty">찾는 쇼핑몰이 없어요.</p>`;
+  $("affNote").hidden=![...DATA.stores,...DATA.promos].some(o=>https(o.aff));
+}
+
+$("cats").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;cat=b.dataset.cat;render()});
+$("q").addEventListener("input",render);
+$("stores").addEventListener("click",e=>{const b=e.target.closest("[data-store]");if(!b)return;const s=store(b.dataset.store);if(s)openLink(targetOf(s),s.android)});
+$("promos").addEventListener("click",e=>{const b=e.target.closest("[data-promo]");if(!b)return;const p=DATA.promos.find(x=>x.id===b.dataset.promo);if(p)openLink(targetOf(p),p.android||store(p.store)?.android)});
+
+function toast(m){$("toast").textContent=m;$("toast").classList.add("on");setTimeout(()=>$("toast").classList.remove("on"),3500)}
+
+fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  DATA={categories:d.categories||[],stores:d.stores||[],promos:d.promos||[]};
+  if(d.updated)$("updated").textContent="정보 확인: "+d.updated;
+  render();
+}).catch(()=>{$("stores").innerHTML='<p class="empty">목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요.</p>'});
+
+if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
+</script>
+</body>
+</html>

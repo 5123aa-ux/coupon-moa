@@ -1,0 +1,12 @@
+{
+ "name": "쿠폰모아",
+ "short_name": "쿠폰모아",
+ "description": "쇼핑몰 이벤트·프로모션 페이지를 카테고리별로 한눈에",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#f5f2ed",
+ "theme_color": "#ff4d2e",
+ "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}
