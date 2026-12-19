@@ -146,11 +146,23 @@ $("promos").addEventListener("click",e=>{const b=e.target.closest("[data-promo]"
 
 function toast(m){$("toast").textContent=m;$("toast").classList.add("on");setTimeout(()=>$("toast").classList.remove("on"),3500)}
 
-fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+/* If data.json is unreachable or broken, show the last list that loaded fine on this phone. */
+const KEEP="coupon-moa-last-good";
+const okData=d=>d&&Array.isArray(d.stores)&&d.stores.length>0&&Array.isArray(d.categories);
+function use(d,stale){
   DATA={categories:d.categories||[],stores:d.stores||[],promos:d.promos||[]};
-  if(d.updated)$("updated").textContent="정보 확인: "+d.updated;
+  $("updated").textContent=(stale?"인터넷 연결이 불안정해 최근에 저장된 목록을 보여 드려요. ":"")+(d.updated?"정보 확인: "+d.updated:"");
   render();
-}).catch(()=>{$("stores").innerHTML='<p class="empty">목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요.</p>'});
+}
+fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
+  if(!okData(d))throw 0;
+  try{localStorage.setItem(KEEP,JSON.stringify(d))}catch(e){}
+  use(d,false);
+}).catch(()=>{
+  let d=null;try{d=JSON.parse(localStorage.getItem(KEEP)||"null")}catch(e){}
+  if(okData(d))use(d,true);
+  else $("stores").innerHTML='<p class="empty">목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요.</p>';
+});
 
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
 </script>
