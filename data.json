@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-20",
  "categories": [
   {
    "id": "all",
@@ -479,5 +479,33 @@
    }
   }
  ],
- "promos": []
+ "promos": [
+  {
+   "id": "coupang-2026-12-xmas-food",
+   "store": "coupang",
+   "title": "크리스마스 푸드 마켓",
+   "url": "https://www.coupang.com",
+   "start": "2026-12-20",
+   "end": "2026-12-27",
+   "memo": "코카콜라, 켈로그, 정관장, 네슬레, CJ제일제당 등 식품 브랜드가 참여하는 연말 식품 행사예요. 할인 상품과 조건은 쿠팡에서 확인하세요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-20",
+   "source": "세계일보 https://www.segye.com/newsView/20261205502348 ; 사테코노미 https://sateconomy.co.kr/news/view/1065602409639852 ('쿠팡은 오는 27일까지 크리스마스 푸드 마켓을 진행')",
+   "i18n": {
+    "ja": {
+     "title": "クリスマス・フードマーケット",
+     "memo": "コカ・コーラ、ケロッグ、正官庄、ネスレ、CJ第一製糖などの食品ブランドが参加する年末の食品セールです。対象商品と条件はCoupangでご確認ください。"
+    },
+    "en": {
+     "title": "Christmas Food Market",
+     "memo": "Year-end food sale with brands such as Coca-Cola, Kellogg's, CheongKwanJang, Nestlé and CJ CheilJedang. Check deals and terms on Coupang."
+    },
+    "zh": {
+     "title": "圣诞美食市集",
+     "memo": "可口可乐、家乐氏、正官庄、雀巢、CJ第一制糖等食品品牌参加的年末食品促销。优惠商品和条件请在Coupang确认。"
+    }
+   }
+  }
+ ]
 }

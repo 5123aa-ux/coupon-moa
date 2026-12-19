@@ -36,6 +36,10 @@ for p in d.get("promos", []):
         errors.append(f"promo {pid}: unknown store {p.get('store')}")
     if urlparse(p.get("url") or "").scheme != "https":
         errors.append(f"promo {pid}: url is not https")
+    if p.get("basis", "official") not in ("official", "news"):
+        errors.append(f"promo {pid}: basis must be official or news")
+    if p.get("basis") == "news" and "http" not in (p.get("source") or ""):
+        errors.append(f"promo {pid}: news basis needs article links in source")
     for k in ("start", "end"):
         if p.get(k) and not date.match(p[k]):
             errors.append(f"promo {pid}: {k} is not YYYY-MM-DD")
