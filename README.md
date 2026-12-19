@@ -1,5 +1,7 @@
 # 쿠폰모아
 
+주소: https://www.coupon-moa.workers.dev (예비: https://5123aa-ux.github.io/coupon-moa/)
+
 쇼핑몰의 이벤트·프로모션 페이지를 카테고리별로 모아 보여 주는 웹앱입니다. 로그인, 회원가입, 광고는 없습니다.
 
 ## 파일
