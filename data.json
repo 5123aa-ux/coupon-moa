@@ -3,31 +3,108 @@
  "categories": [
   {
    "id": "all",
-   "name": "전체"
+   "name": "전체",
+   "i18n": {
+    "ja": {
+     "name": "すべて"
+    },
+    "en": {
+     "name": "All"
+    },
+    "zh": {
+     "name": "全部"
+    }
+   }
   },
   {
    "id": "mall",
-   "name": "종합몰"
+   "name": "종합몰",
+   "i18n": {
+    "ja": {
+     "name": "総合モール"
+    },
+    "en": {
+     "name": "Marketplaces"
+    },
+    "zh": {
+     "name": "综合商城"
+    }
+   }
   },
   {
    "id": "fashion",
-   "name": "패션"
+   "name": "패션",
+   "i18n": {
+    "ja": {
+     "name": "ファッション"
+    },
+    "en": {
+     "name": "Fashion"
+    },
+    "zh": {
+     "name": "时尚"
+    }
+   }
   },
   {
    "id": "beauty",
-   "name": "뷰티"
+   "name": "뷰티",
+   "i18n": {
+    "ja": {
+     "name": "ビューティー"
+    },
+    "en": {
+     "name": "Beauty"
+    },
+    "zh": {
+     "name": "美妆"
+    }
+   }
   },
   {
    "id": "food",
-   "name": "식품·장보기"
+   "name": "식품·장보기",
+   "i18n": {
+    "ja": {
+     "name": "食品・スーパー"
+    },
+    "en": {
+     "name": "Groceries"
+    },
+    "zh": {
+     "name": "食品生鲜"
+    }
+   }
   },
   {
    "id": "living",
-   "name": "리빙"
+   "name": "리빙",
+   "i18n": {
+    "ja": {
+     "name": "インテリア・雑貨"
+    },
+    "en": {
+     "name": "Home & living"
+    },
+    "zh": {
+     "name": "家居"
+    }
+   }
   },
   {
    "id": "tv",
-   "name": "홈쇼핑·면세"
+   "name": "홈쇼핑·면세",
+   "i18n": {
+    "ja": {
+     "name": "ホームショッピング・免税店"
+    },
+    "en": {
+     "name": "TV shopping & duty free"
+    },
+    "zh": {
+     "name": "电视购物·免税店"
+    }
+   }
   }
  ],
  "stores": [
@@ -40,7 +117,21 @@
    "android": "com.coupang.mobile",
    "aff": "",
    "note": "상단 메뉴 '이벤트/쿠폰'",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "Coupang",
+     "note": "上部メニュー「イベント/クーポン」"
+    },
+    "en": {
+     "name": "Coupang",
+     "note": "Top menu: Events/Coupons"
+    },
+    "zh": {
+     "name": "Coupang",
+     "note": "顶部菜单“活动/优惠券”"
+    }
+   }
   },
   {
    "id": "gmarket",
@@ -51,7 +142,18 @@
    "android": "com.ebay.kr.gmarket",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "Gmarket"
+    },
+    "en": {
+     "name": "Gmarket"
+    },
+    "zh": {
+     "name": "Gmarket"
+    }
+   }
   },
   {
    "id": "auction",
@@ -62,7 +164,18 @@
    "android": "com.ebay.kr.auction",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "AUCTION"
+    },
+    "en": {
+     "name": "AUCTION"
+    },
+    "zh": {
+     "name": "AUCTION"
+    }
+   }
   },
   {
    "id": "11st",
@@ -73,7 +186,21 @@
    "android": "com.elevenst",
    "aff": "",
    "note": "매달 '월간 십일절'",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "11番街",
+     "note": "毎月「月間11節」セール"
+    },
+    "en": {
+     "name": "11st",
+     "note": "Monthly '11-day' sale"
+    },
+    "zh": {
+     "name": "11st",
+     "note": "每月“11节”促销"
+    }
+   }
   },
   {
    "id": "ssg",
@@ -84,7 +211,21 @@
    "android": "kr.co.ssg",
    "aff": "",
    "note": "이벤트 모음 페이지",
-   "page": "event"
+   "page": "event",
+   "i18n": {
+    "ja": {
+     "name": "SSG.COM",
+     "note": "イベント一覧ページ"
+    },
+    "en": {
+     "name": "SSG.COM",
+     "note": "Event list page"
+    },
+    "zh": {
+     "name": "SSG.COM",
+     "note": "活动汇总页面"
+    }
+   }
   },
   {
    "id": "shinsegaemall",
@@ -95,7 +236,21 @@
    "android": "com.shinsegae.mobile.froyo",
    "aff": "",
    "note": "기획전 모음 페이지",
-   "page": "event"
+   "page": "event",
+   "i18n": {
+    "ja": {
+     "name": "新世界モール",
+     "note": "特集一覧ページ"
+    },
+    "en": {
+     "name": "Shinsegae Mall",
+     "note": "Special sales page"
+    },
+    "zh": {
+     "name": "新世界商城",
+     "note": "专题活动页面"
+    }
+   }
   },
   {
    "id": "musinsa",
@@ -106,7 +261,21 @@
    "android": "com.musinsa.store",
    "aff": "",
    "note": "쿠폰 등록은 앱에서만",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "MUSINSA",
+     "note": "クーポン登録はアプリのみ"
+    },
+    "en": {
+     "name": "MUSINSA",
+     "note": "Coupons can only be added in the app"
+    },
+    "zh": {
+     "name": "MUSINSA",
+     "note": "优惠券只能在应用中登记"
+    }
+   }
   },
   {
    "id": "29cm",
@@ -117,7 +286,18 @@
    "android": "com.the29cm.app29cm",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "29CM"
+    },
+    "en": {
+     "name": "29CM"
+    },
+    "zh": {
+     "name": "29CM"
+    }
+   }
   },
   {
    "id": "zigzag",
@@ -128,7 +308,18 @@
    "android": "com.croquis.zigzag",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "ZIGZAG"
+    },
+    "en": {
+     "name": "ZIGZAG"
+    },
+    "zh": {
+     "name": "ZIGZAG"
+    }
+   }
   },
   {
    "id": "ably",
@@ -139,7 +330,18 @@
    "android": "com.banhala.android",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "ABLY"
+    },
+    "en": {
+     "name": "ABLY"
+    },
+    "zh": {
+     "name": "ABLY"
+    }
+   }
   },
   {
    "id": "oliveyoung",
@@ -150,7 +352,21 @@
    "android": "com.oliveyoung",
    "aff": "",
    "note": "이벤트 목록 페이지",
-   "page": "event"
+   "page": "event",
+   "i18n": {
+    "ja": {
+     "name": "OLIVE YOUNG",
+     "note": "イベント一覧ページ"
+    },
+    "en": {
+     "name": "OLIVE YOUNG",
+     "note": "Event list page"
+    },
+    "zh": {
+     "name": "OLIVE YOUNG",
+     "note": "活动列表页面"
+    }
+   }
   },
   {
    "id": "kurly",
@@ -161,7 +377,18 @@
    "android": "com.dbs.kurly.m2",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "Kurly"
+    },
+    "en": {
+     "name": "Kurly"
+    },
+    "zh": {
+     "name": "Kurly"
+    }
+   }
   },
   {
    "id": "ohou",
@@ -172,7 +399,18 @@
    "android": "net.bucketplace",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "今日の家 (ohou)"
+    },
+    "en": {
+     "name": "Today's House (ohou)"
+    },
+    "zh": {
+     "name": "今日之家 (ohou)"
+    }
+   }
   },
   {
    "id": "hmall",
@@ -183,7 +421,18 @@
    "android": "com.hmallapp",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "Hyundai Hmall"
+    },
+    "en": {
+     "name": "Hyundai Hmall"
+    },
+    "zh": {
+     "name": "现代Hmall"
+    }
+   }
   },
   {
    "id": "cjonstyle",
@@ -194,7 +443,18 @@
    "android": "com.cjoshppingphone",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "CJ OnStyle"
+    },
+    "en": {
+     "name": "CJ OnStyle"
+    },
+    "zh": {
+     "name": "CJ OnStyle"
+    }
+   }
   },
   {
    "id": "lottedfs",
@@ -205,7 +465,18 @@
    "android": "com.lotte.lottedutyfree",
    "aff": "",
    "note": "",
-   "page": "home"
+   "page": "home",
+   "i18n": {
+    "ja": {
+     "name": "ロッテ免税店"
+    },
+    "en": {
+     "name": "Lotte Duty Free"
+    },
+    "zh": {
+     "name": "乐天免税店"
+    }
+   }
   }
  ],
  "promos": []

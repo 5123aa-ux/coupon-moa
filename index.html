@@ -6,6 +6,18 @@
 <title>쿠폰모아 · 쇼핑몰 이벤트·쿠폰 한눈에</title>
 <meta name="description" content="쿠팡, G마켓, 11번가, 무신사, 올리브영 등 쇼핑몰의 이벤트와 프로모션 페이지를 카테고리별로 모아 보여 드려요. 앱이 있으면 앱으로, 없으면 웹으로 바로 열려요.">
 <meta name="theme-color" content="#ff4d2e">
+<link rel="canonical" href="https://www.coupon-moa.workers.dev/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="쿠폰모아">
+<meta property="og:title" content="쿠폰모아 · 쇼핑몰 이벤트·쿠폰 한눈에">
+<meta property="og:description" content="쿠팡, 11번가, 무신사, 올리브영 등 16개 쇼핑몰 이벤트를 카테고리별로 한 번에. 앱이 있으면 앱으로 바로 열려요. 한국어·日本語·English·中文">
+<meta property="og:url" content="https://www.coupon-moa.workers.dev/">
+<meta property="og:image" content="https://www.coupon-moa.workers.dev/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="쿠폰모아: 쇼핑몰 이벤트·쿠폰 한눈에">
+<meta property="og:locale" content="ko_KR">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="icon.svg">
@@ -13,15 +25,19 @@
 :root{color-scheme:light dark;--bg:light-dark(#f5f2ed,#121110);--card:light-dark(#fff,#1d1b19);--ink:light-dark(#191714,#f3efe8);--mute:light-dark(#6e675e,#a59d92);--line:light-dark(#e6dfd4,#34302b);--soft:light-dark(#efe9df,#262320);--red:#ff4d2e;--yel:#ffd43b}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;word-break:keep-all}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;overflow-wrap:anywhere}
+html:lang(ko) body{word-break:keep-all}
+h1{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+@media(max-width:560px){h1 small{display:none}}
 .wrap{max-width:960px;margin:0 auto;padding:0 16px}
 header.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header.top .wrap{display:flex;align-items:center;gap:10px;height:60px}
 .mark{width:36px;height:36px;border-radius:11px;background:var(--red);color:#fff;display:grid;place-items:center;flex:none}
 h1{font-size:21px;font-weight:900;margin:0;letter-spacing:-.02em}
 h1 small{font-size:13px;font-weight:600;color:var(--mute);margin-left:6px;letter-spacing:0}
+.lang{margin-left:auto;height:38px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;padding:0 8px;font:inherit;font-size:14px;font-weight:700}
 .hero{margin:18px 0 8px;border-radius:24px;background:var(--red);color:#fff;padding:22px 22px 20px;position:relative;overflow:hidden}
-.hero h2{margin:0 0 6px;font-size:24px;line-height:1.3;font-weight:900;letter-spacing:-.02em}
+.hero h2{white-space:pre-line;margin:0 0 6px;font-size:24px;line-height:1.3;font-weight:900;letter-spacing:-.02em}
 .hero p{margin:0;font-size:15px;opacity:.92;max-width:34em}
 .hero .how{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .hero .how span{background:rgba(255,255,255,.18);border-radius:999px;padding:4px 11px;font-size:13px;font-weight:700}
@@ -59,32 +75,34 @@ footer p{margin:0 0 6px}
 <body>
 <header class="top"><div class="wrap">
   <span class="mark" aria-hidden="true"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v2a3 3 0 0 0 0 6v2a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-2a3 3 0 0 0 0-6Z"/><path d="M14 5v14" stroke-dasharray="2 2.5"/></svg></span>
-  <h1>쿠폰모아<small>쇼핑몰 이벤트 한눈에</small></h1>
+  <h1><span data-i="name">쿠폰모아</span><small data-i="tag">쇼핑몰 이벤트 한눈에</small></h1>
+  <select class="lang" id="lang" aria-label="언어 · Language"><option value="ko">한국어</option><option value="ja">日本語</option><option value="en">English</option><option value="zh">中文</option></select>
 </div></header>
 
 <main class="wrap">
   <section class="hero">
-    <h2>쇼핑몰 이벤트·쿠폰,<br>여기서 한 번에 찾아가요</h2>
-    <p>카테고리별로 모아 둔 쇼핑몰 이벤트 페이지를 누르면 바로 열려요.</p>
-    <div class="how"><span class="y">앱이 있으면 앱으로</span><span>없으면 웹사이트로</span></div>
+    <h2 data-i="heroH">쇼핑몰 이벤트·쿠폰,
+여기서 한 번에 찾아가요</h2>
+    <p data-i="heroP">카테고리별로 모아 둔 쇼핑몰 이벤트 페이지를 누르면 바로 열려요.</p>
+    <div class="how"><span class="y" data-i="howApp">앱이 있으면 앱으로</span><span data-i="howWeb">없으면 웹사이트로</span></div>
   </section>
 
-  <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="q" type="search" placeholder="쇼핑몰, 이벤트 검색" autocomplete="off" aria-label="검색"></label>
-  <div class="chips" id="cats" role="toolbar" aria-label="카테고리"></div>
+  <label class="search"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg><input id="q" type="search" placeholder="쇼핑몰, 이벤트 검색" data-ip="searchPh" autocomplete="off" aria-label="검색" data-ia="search"></label>
+  <div class="chips" id="cats" role="toolbar" aria-label="카테고리" data-ia="catLabel"></div>
 
   <section id="promoSec" hidden>
-    <div class="sh"><h3>진행 중인 프로모션</h3><span class="n" id="promoN"></span></div>
+    <div class="sh"><h3 data-i="promoH">진행 중인 프로모션</h3><span class="n" id="promoN"></span></div>
     <div class="promos" id="promos"></div>
   </section>
 
   <section>
-    <div class="sh"><h3>쇼핑몰 이벤트 페이지</h3><span class="n" id="storeN"></span></div>
-    <div class="grid" id="stores"><p class="empty">불러오는 중…</p></div>
+    <div class="sh"><h3 data-i="storeH">쇼핑몰 이벤트 페이지</h3><span class="n" id="storeN"></span></div>
+    <div class="grid" id="stores"><p class="empty" data-i="loading">불러오는 중…</p></div>
   </section>
 
   <footer>
-    <p>쿠폰모아는 각 쇼핑몰과 제휴 관계가 아니에요. 이벤트와 혜택은 쇼핑몰 사정에 따라 바뀌거나 끝날 수 있으니, 열린 페이지에서 조건을 꼭 확인하세요.</p>
-    <p id="affNote" hidden>일부 링크는 제휴 링크예요. 이 링크로 구매하면 쿠폰모아가 수수료를 받을 수 있지만, 구매 가격은 같아요.</p>
+    <p data-i="disclaim">쿠폰모아는 각 쇼핑몰과 제휴 관계가 아니에요. 이벤트와 혜택은 쇼핑몰 사정에 따라 바뀌거나 끝날 수 있으니, 열린 페이지에서 조건을 꼭 확인하세요.</p>
+    <p id="affNote" hidden data-i="affNote">일부 링크는 제휴 링크예요. 이 링크로 구매하면 쿠폰모아가 수수료를 받을 수 있지만, 구매 가격은 같아요.</p>
     <p id="updated"></p>
   </footer>
 </main>
@@ -95,7 +113,20 @@ footer p{margin:0 0 6px}
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const https=u=>{try{const x=new URL(u);return x.protocol==="https:"?x.href:""}catch(e){return""}};
-let DATA={categories:[],stores:[],promos:[]},cat="all";
+let DATA={categories:[],stores:[],promos:[]},cat="all",STALE=false,UPDATED="";
+const I18N={"ko": {"name": "쿠폰모아", "tag": "쇼핑몰 이벤트 한눈에", "title": "쿠폰모아 · 쇼핑몰 이벤트·쿠폰 한눈에", "heroH": "쇼핑몰 이벤트·쿠폰,\n여기서 한 번에 찾아가요", "heroP": "카테고리별로 모아 둔 쇼핑몰 이벤트 페이지를 누르면 바로 열려요.", "howApp": "앱이 있으면 앱으로", "howWeb": "없으면 웹사이트로", "searchPh": "쇼핑몰, 이벤트 검색", "search": "검색", "catLabel": "카테고리", "promoH": "진행 중인 프로모션", "storeH": "쇼핑몰 이벤트 페이지", "loading": "불러오는 중…", "disclaim": "쿠폰모아는 각 쇼핑몰과 제휴 관계가 아니에요. 이벤트와 혜택은 쇼핑몰 사정에 따라 바뀌거나 끝날 수 있으니, 열린 페이지에서 조건을 꼭 확인하세요.", "affNote": "일부 링크는 제휴 링크예요. 이 링크로 구매하면 쿠폰모아가 수수료를 받을 수 있지만, 구매 가격은 같아요.", "nStores": "{n}곳", "nPromos": "{n}개", "until": "{d}까지", "goEvent": "이벤트 보기", "goHome": "공식 사이트 열기", "aff": "제휴", "none": "찾는 쇼핑몰이 없어요.", "fail": "목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요.", "stale": "인터넷 연결이 불안정해 최근에 저장된 목록을 보여 드려요.", "checked": "정보 확인: {d}", "koOnly": "쇼핑몰 페이지는 대부분 한국어예요."}, "ja": {"name": "クーポンモア", "tag": "韓国ショッピングモールのイベントを一目で", "title": "クーポンモア · 韓国ショッピングモールのイベント・クーポン", "heroH": "韓国のショッピングモールのイベント・クーポンを\nここからまとめてチェック", "heroP": "カテゴリー別に集めたショッピングモールのイベントページを、タップするとすぐに開きます。", "howApp": "アプリがあればアプリで", "howWeb": "なければウェブサイトで", "searchPh": "ショッピングモール・イベントを検索", "search": "検索", "catLabel": "カテゴリー", "promoH": "開催中のプロモーション", "storeH": "ショッピングモールのイベントページ", "loading": "読み込み中…", "disclaim": "クーポンモアは各ショッピングモールと提携していません。イベントや特典はモールの都合で変更・終了することがあるため、開いたページで条件を必ずご確認ください。", "affNote": "一部のリンクは提携リンクです。このリンクから購入するとクーポンモアが手数料を受け取ることがありますが、購入価格は変わりません。", "nStores": "{n}件", "nPromos": "{n}件", "until": "{d}まで", "goEvent": "イベントを見る", "goHome": "公式サイトを開く", "aff": "提携", "none": "該当するショッピングモールがありません。", "fail": "一覧を読み込めませんでした。しばらくしてからもう一度開いてください。", "stale": "接続が不安定なため、最近保存した一覧を表示しています。", "checked": "情報確認: {d}", "koOnly": "ショッピングモールのページはほとんど韓国語です。"}, "en": {"name": "Coupon Moa", "tag": "Korean shopping deals at a glance", "title": "Coupon Moa · Korean shopping-mall events and coupons", "heroH": "Korean shopping-mall events and coupons,\nall in one place", "heroP": "Event pages of Korean shopping malls, sorted by category. Tap one to open it.", "howApp": "Opens the app if you have it", "howWeb": "Otherwise the website", "searchPh": "Search malls or events", "search": "Search", "catLabel": "Categories", "promoH": "Running promotions", "storeH": "Shopping-mall event pages", "loading": "Loading…", "disclaim": "Coupon Moa is not affiliated with these shopping malls. Events and offers can change or end at any time, so check the terms on the page that opens.", "affNote": "Some links are affiliate links: Coupon Moa may earn a commission if you buy through them, at no extra cost to you.", "nStores": "{n} malls", "nPromos": "{n}", "until": "Until {d}", "goEvent": "See events", "goHome": "Open official site", "aff": "Affiliate", "none": "No matching malls.", "fail": "Couldn't load the list. Please try again shortly.", "stale": "Your connection is unstable, so this is the last list saved on your device.", "checked": "Checked: {d}", "koOnly": "Most mall pages are in Korean."}, "zh": {"name": "优惠券集合", "tag": "韩国购物网站活动一览", "title": "优惠券集合 · 韩国购物网站活动与优惠券", "heroH": "韩国购物网站的活动和优惠券，\n在这里一次找齐", "heroP": "按类别整理的购物网站活动页面，点一下即可打开。", "howApp": "已安装应用就用应用打开", "howWeb": "否则打开网站", "searchPh": "搜索购物网站或活动", "search": "搜索", "catLabel": "类别", "promoH": "进行中的促销", "storeH": "购物网站活动页面", "loading": "加载中…", "disclaim": "本网站与各购物网站无合作关系。活动和优惠可能变更或提前结束，请在打开的页面上确认条件。", "affNote": "部分链接为合作链接：通过这些链接购买时本网站可能获得佣金，但您的购买价格不变。", "nStores": "{n}家", "nPromos": "{n}个", "until": "{d}截止", "goEvent": "查看活动", "goHome": "打开官网", "aff": "合作", "none": "没有找到相关购物网站。", "fail": "无法加载列表，请稍后再试。", "stale": "网络不稳定，正在显示最近保存的列表。", "checked": "信息确认: {d}", "koOnly": "购物网站页面大多为韩语。"}};
+let LANG="ko";
+try{const saved=localStorage.getItem("coupon-moa-lang"),nav=(navigator.language||"ko").slice(0,2).toLowerCase();LANG=I18N[saved]?saved:I18N[nav]?nav:"ko"}catch(e){}
+const t=(k,v={})=>String((I18N[LANG]||I18N.ko)[k]??I18N.ko[k]??k).replace(/\{(\w+)\}/g,(m,x)=>v[x]??"");
+/* data fields in the screen language, falling back to Korean */
+const L=(o,f)=>String((o&&o.i18n&&o.i18n[LANG]&&o.i18n[LANG][f])||(o&&o[f])||"");
+function applyLang(){
+  document.documentElement.lang=LANG;$("lang").value=LANG;document.title=t("title");
+  for(const el of document.querySelectorAll("[data-i]"))el.textContent=t(el.dataset.i);
+  for(const el of document.querySelectorAll("[data-ip]"))el.placeholder=t(el.dataset.ip);
+  for(const el of document.querySelectorAll("[data-ia]"))el.setAttribute("aria-label",t(el.dataset.ia));
+  if(DATA.stores.length)render();
+}
 
 /* where a tap goes: the affiliate link once there is one, else the official page */
 const targetOf=o=>https(o.aff)||https(o.web||o.url);
@@ -117,28 +148,32 @@ function openLink(url,pkg){
 }
 
 const store=id=>DATA.stores.find(s=>s.id===id);
-const logo=s=>`<span class="lg" style="--c:${/^#[0-9a-f]{3,8}$/i.test(s?.color||"")?s.color:"#6b665c"}" aria-hidden="true">${esc(Array.from(String(s?.name||"?"))[0])}</span>`;
+const logo=s=>`<span class="lg" style="--c:${/^#[0-9a-f]{3,8}$/i.test(s?.color||"")?s.color:"#6b665c"}" aria-hidden="true">${esc(Array.from(L(s,"name")||"?")[0])}</span>`;
 const today=()=>{const d=new Date();return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")};
 const live=p=>(!p.start||p.start.slice(0,10)<=today())&&(!p.end||p.end>=today());
 const md=s=>s?Number(s.slice(5,7))+"/"+Number(s.slice(8,10)):"";
 
 function render(){
   const q=$("q").value.trim().toLowerCase();
-  $("cats").innerHTML=DATA.categories.map(c=>`<button type="button" data-cat="${esc(c.id)}" aria-pressed="${cat===c.id}">${esc(c.name)}</button>`).join("");
+  $("cats").innerHTML=DATA.categories.map(c=>`<button type="button" data-cat="${esc(c.id)}" aria-pressed="${cat===c.id}">${esc(L(c,"name"))}</button>`).join("");
+  const catName=s=>L(DATA.categories.find(c=>c.id===s.cat),"name");
   const inCat=s=>cat==="all"||s?.cat===cat;
   const hit=(...xs)=>!q||xs.join(" ").toLowerCase().includes(q);
 
-  const promos=DATA.promos.filter(p=>live(p)&&targetOf(p)&&inCat(store(p.store))&&hit(p.title,p.memo,store(p.store)?.name));
+  const promos=DATA.promos.filter(p=>live(p)&&targetOf(p)&&inCat(store(p.store))&&hit(p.title,L(p,"title"),p.memo,L(p,"memo"),store(p.store)?.name,L(store(p.store),"name")));
   promos.sort((a,b)=>String(a.end||"9").localeCompare(String(b.end||"9")));
-  $("promoSec").hidden=!promos.length;$("promoN").textContent=promos.length?promos.length+"개":"";
-  $("promos").innerHTML=promos.map(p=>{const s=store(p.store);return `<button type="button" class="pr" data-promo="${esc(p.id)}">${logo(s)}<span><b>${esc(s?.name||"")}${https(p.aff)?'<span class="tag">제휴</span>':""}</b><strong>${esc(p.title)}</strong>${p.end?`<em>${esc(md(p.end))}까지</em>`:""}</span></button>`}).join("");
+  $("promoSec").hidden=!promos.length;$("promoN").textContent=promos.length?t("nPromos",{n:promos.length}):"";
+  $("promos").innerHTML=promos.map(p=>{const s=store(p.store);return `<button type="button" class="pr" data-promo="${esc(p.id)}">${logo(s)}<span><b>${esc(L(s,"name"))}${https(p.aff)?`<span class="tag">${esc(t("aff"))}</span>`:""}</b><strong>${esc(L(p,"title"))}</strong>${p.end?`<em>${esc(t("until",{d:md(p.end)}))}</em>`:""}</span></button>`}).join("");
 
-  const stores=DATA.stores.filter(s=>targetOf(s)&&inCat(s)&&hit(s.name,s.note,(DATA.categories.find(c=>c.id===s.cat)||{}).name));
-  $("storeN").textContent=stores.length+"곳";
-  $("stores").innerHTML=stores.length?stores.map(s=>`<button type="button" class="st" data-store="${esc(s.id)}">${logo(s)}<span><strong>${esc(s.name)}</strong>${https(s.aff)?'<span class="tag">제휴</span>':""}<br><small>${esc(s.note||(DATA.categories.find(c=>c.id===s.cat)||{}).name||"")}</small></span><span class="go">${s.page==="event"?"이벤트 보기":"공식 사이트 열기"} ↗</span></button>`).join(""):`<p class="empty">찾는 쇼핑몰이 없어요.</p>`;
+  const stores=DATA.stores.filter(s=>targetOf(s)&&inCat(s)&&hit(s.name,L(s,"name"),s.note,L(s,"note"),catName(s)));
+  $("storeN").textContent=t("nStores",{n:stores.length});
+  $("stores").innerHTML=stores.length?stores.map(s=>`<button type="button" class="st" data-store="${esc(s.id)}">${logo(s)}<span><strong>${esc(L(s,"name"))}</strong>${https(s.aff)?`<span class="tag">${esc(t("aff"))}</span>`:""}<br><small>${esc(L(s,"note")||catName(s))}</small></span><span class="go">${esc(s.page==="event"?t("goEvent"):t("goHome"))} ↗</span></button>`).join(""):`<p class="empty">${esc(t("none"))}</p>`;
+  $("updated").textContent=[STALE?t("stale"):"",UPDATED?t("checked",{d:UPDATED}):"",LANG!=="ko"?t("koOnly"):""].filter(Boolean).join(" ");
   $("affNote").hidden=![...DATA.stores,...DATA.promos].some(o=>https(o.aff));
 }
 
+$("lang").addEventListener("change",()=>{LANG=$("lang").value;try{localStorage.setItem("coupon-moa-lang",LANG)}catch(e){}applyLang()});
+applyLang();
 $("cats").addEventListener("click",e=>{const b=e.target.closest("[data-cat]");if(!b)return;cat=b.dataset.cat;render()});
 $("q").addEventListener("input",render);
 $("stores").addEventListener("click",e=>{const b=e.target.closest("[data-store]");if(!b)return;const s=store(b.dataset.store);if(s)openLink(targetOf(s),s.android)});
@@ -151,7 +186,7 @@ const KEEP="coupon-moa-last-good";
 const okData=d=>d&&Array.isArray(d.stores)&&d.stores.length>0&&Array.isArray(d.categories);
 function use(d,stale){
   DATA={categories:d.categories||[],stores:d.stores||[],promos:d.promos||[]};
-  $("updated").textContent=(stale?"인터넷 연결이 불안정해 최근에 저장된 목록을 보여 드려요. ":"")+(d.updated?"정보 확인: "+d.updated:"");
+  STALE=!!stale;UPDATED=d.updated||"";
   render();
 }
 fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
@@ -161,7 +196,7 @@ fetch("data.json",{cache:"no-cache"}).then(r=>{if(!r.ok)throw 0;return r.json()}
 }).catch(()=>{
   let d=null;try{d=JSON.parse(localStorage.getItem(KEEP)||"null")}catch(e){}
   if(okData(d))use(d,true);
-  else $("stores").innerHTML='<p class="empty">목록을 불러오지 못했어요. 잠시 후 다시 열어 주세요.</p>';
+  else $("stores").innerHTML=`<p class="empty">${esc(t("fail"))}</p>`;
 });
 
 if("serviceWorker" in navigator&&location.protocol==="https:"){navigator.serviceWorker.register("sw.js").catch(()=>{})}
