@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "categories": [
   {
    "id": "all",
@@ -504,6 +504,60 @@
     "zh": {
      "title": "圣诞美食市集",
      "memo": "可口可乐、家乐氏、正官庄、雀巢、CJ第一制糖等食品品牌参加的年末食品促销。优惠商品和条件请在Coupang确认。"
+    }
+   }
+  },
+  {
+   "id": "coupang-2026-12-toy-christmas",
+   "store": "coupang",
+   "title": "토이 크리스마스 완구 특가전",
+   "url": "https://www.coupang.com",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "memo": "영유아 교육 완구부터 성인 취미용품까지 200여 브랜드, 1만5000여 개 상품을 특가로 팔아요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-21",
+   "source": "디지털데일리 2026-12-21 https://www.ddaily.co.kr/page/view/2026122109530376841 ('쿠팡은 오는 25일까지 토이 크리스마스 기획전을 통해 … 1만5000여개 상품을 특가에 판매')",
+   "i18n": {
+    "ja": {
+     "title": "トイ・クリスマス おもちゃ特価セール",
+     "memo": "知育玩具から大人の趣味用品まで、約200ブランド・1万5000点以上を特価で販売します。"
+    },
+    "en": {
+     "title": "Toy Christmas sale",
+     "memo": "About 15,000 items from some 200 brands, from educational toys for little ones to hobby goods for adults, at special prices."
+    },
+    "zh": {
+     "title": "玩具圣诞特价专场",
+     "memo": "从婴幼儿益智玩具到成人兴趣用品，约200个品牌、1万5000多件商品特价销售。"
+    }
+   }
+  },
+  {
+   "id": "shinsegaemall-2026-12-goodbye",
+   "store": "shinsegaemall",
+   "title": "연말 결산 '굿바이 2026, 헬로 신세계'",
+   "url": "https://shinsegaemall.ssg.com/page/pc/plan_index.ssg",
+   "start": "2026-12-21",
+   "end": "2026-12-27",
+   "memo": "겨울 아우터, 선물용 화장품, 새해 리빙 상품 행사예요. K2·아이더 겨울 아우터를 최대 75% 할인해요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-21",
+   "source": "디지털데일리 2026-12-21 https://www.ddaily.co.kr/page/view/2026122109530376841 ('신세계몰은 오는 27일까지 연말 결산 행사 굿바이 2026, 헬로 신세계를 열고 … K2와 아이더의 겨울 아우터를 최대 75% 할인')",
+   "i18n": {
+    "ja": {
+     "title": "年末決算セール「Goodbye 2026, Hello Shinsegae」",
+     "memo": "冬のアウター、ギフト向けコスメ、新年のリビング用品のセールです。K2・EIDERの冬アウターが最大75%オフ。"
+    },
+    "en": {
+     "title": "Year-end sale 'Goodbye 2026, Hello Shinsegae'",
+     "memo": "Winter outerwear, gift cosmetics and home goods for the new year. K2 and EIDER winter jackets up to 75% off."
+    },
+    "zh": {
+     "title": "年末结算促销“Goodbye 2026, Hello Shinsegae”",
+     "memo": "冬季外套、礼品美妆和新年家居用品促销。K2、EIDER冬季外套最高75%折扣。"
     }
    }
   }
