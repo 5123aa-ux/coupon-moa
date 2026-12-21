@@ -560,6 +560,33 @@
      "memo": "冬季外套、礼品美妆和新年家居用品促销。K2、EIDER冬季外套最高75%折扣。"
     }
    }
+  },
+  {
+   "id": "kurly-2026-12-holiday-market",
+   "store": "kurly",
+   "title": "홀리데이마켓 (최대 74%)",
+   "url": "https://www.kurly.com",
+   "start": "2026-12-21",
+   "end": "2026-12-25",
+   "memo": "선물과 홈파티에 맞는 상품 2500여 개를 최대 74% 할인해요. 선물용·파티용 할인 쿠폰도 있어요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-21",
+   "source": "디지털데일리 2026-12-01 https://www.ddaily.co.kr/page/view/2026120109075596103 ('컬리는 오는 25일까지 홀리데이마켓을 열고 … 2500여개를 최대 74% 할인 판매')",
+   "i18n": {
+    "ja": {
+     "title": "ホリデーマーケット(最大74%オフ)",
+     "memo": "ギフトやホームパーティー向けの約2500商品を最大74%オフで販売。ギフト用・パーティー用の割引クーポンもあります。"
+    },
+    "en": {
+     "title": "Holiday Market (up to 74% off)",
+     "memo": "About 2,500 items for gifts and home parties at up to 74% off, plus discount coupons for gift and party items."
+    },
+    "zh": {
+     "title": "假日市集(最高74%折扣)",
+     "memo": "约2500件适合送礼和家庭派对的商品最高74%折扣，另有礼品和派对商品优惠券。"
+    }
+   }
   }
  ]
 }
