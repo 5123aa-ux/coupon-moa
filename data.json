@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-26",
  "categories": [
   {
    "id": "all",
@@ -585,6 +585,60 @@
     "zh": {
      "title": "假日市集(最高74%折扣)",
      "memo": "约2500件适合送礼和家庭派对的商品最高74%折扣，另有礼品和派对商品优惠券。"
+    }
+   }
+  },
+  {
+   "id": "11st-2026-12-jjintem-festa",
+   "store": "11st",
+   "title": "찐템페스타 연말 특가",
+   "url": "https://www.11st.co.kr",
+   "start": "2026-12-26",
+   "end": "2026-12-31",
+   "memo": "연말 모임용 의류·화장품, 겨울 보습 화장품, 선물용 꽃다발, 새해 다이어리, 침구·방한용품 인기 상품을 특가로 팔아요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-26",
+   "source": "연합뉴스(파이낸셜뉴스 게재) 2026-12-26 https://www.fnnews.com/news/202612260700340738 ; 세계일보 2026-12-26 https://www.segye.com/newsView/20261226501437 ('11번가는 오는 31일까지 찐템페스타를 열어 … 인기 상품을 특가에 판매')",
+   "i18n": {
+    "ja": {
+     "title": "「チンテムフェスタ」年末特価",
+     "memo": "年末の集まり向けの服・コスメ、冬の保湿コスメ、ギフト用の花束、新年の手帳、寝具・防寒グッズなどの人気商品を特価で販売します。"
+    },
+    "en": {
+     "title": "'Jjintem Festa' year-end deals",
+     "memo": "Popular year-end picks at special prices: party outfits and cosmetics, winter moisturizers, gift bouquets, new-year planners, bedding and cold-weather goods."
+    },
+    "zh": {
+     "title": "“真品节”年末特价",
+     "memo": "年末聚会服装和美妆、冬季保湿护肤品、礼品花束、新年日记本、床品和防寒用品等人气商品特价销售。"
+    }
+   }
+  },
+  {
+   "id": "ably-2026-12-awards",
+   "store": "ably",
+   "title": "2026 에이블리 어워즈 (최대 20% 쿠폰)",
+   "url": "https://m.a-bly.com",
+   "start": "2026-12-26",
+   "end": "2026-12-31",
+   "memo": "올해 인기 마켓·브랜드 선정 상품에 최대 20% 할인 쿠폰을 줘요. 화장품·생활 부문은 매일 카테고리별 선착순 100명에게 50% 할인 쿠폰도 있어요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-26",
+   "source": "세계일보 2026-12-26 https://www.segye.com/newsView/20261226501437 ('패션·화장품 선정 상품에는 최대 20% 할인 쿠폰 … 매일 카테고리별 선착순 100명에게 50% 할인 쿠폰'); 서울파이낸스 2026-12-23 https://www.seoulfn.com/news/articleView.html?idxno=646667 ('31일까지 연말결산 프로모션 2026 에이블리 어워즈')",
+   "i18n": {
+    "ja": {
+     "title": "2026 ABLYアワード(最大20%クーポン)",
+     "memo": "今年の人気マーケット・ブランドの選定商品に最大20%割引クーポン。コスメ・生活部門では毎日カテゴリー別に先着100名へ50%割引クーポンもあります。"
+    },
+    "en": {
+     "title": "2026 ABLY Awards (up to 20% coupons)",
+     "memo": "Up to 20% off coupons on this year's award-winning shops and brands. Beauty and living categories also give 50% off coupons to the first 100 people per category each day."
+    },
+    "zh": {
+     "title": "2026 ABLY年度大奖(最高20%优惠券)",
+     "memo": "年度人气店铺和品牌的入选商品提供最高20%优惠券。美妆和生活类每天每个类别前100名还可领取50%优惠券。"
     }
    }
   }
