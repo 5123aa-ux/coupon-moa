@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-28",
  "categories": [
   {
    "id": "all",
@@ -683,6 +683,33 @@
     "zh": {
      "title": "2026 ABLY年度大奖(最高20%优惠券)",
      "memo": "年度人气店铺和品牌的入选商品提供最高20%优惠券。美妆和生活类每天每个类别前100名还可领取50%优惠券。"
+    }
+   }
+  },
+  {
+   "id": "shinsegaemall-2027-01-seollal-preorder",
+   "store": "shinsegaemall",
+   "title": "설 선물세트 사전예약 (5% 적립)",
+   "url": "https://shinsegaemall.ssg.com/page/pc/plan_index.ssg",
+   "start": "2026-12-18",
+   "end": "2027-01-17",
+   "memo": "신세계백화점 한우·과일·건강식품·차 선물세트를 미리 예약해요. 신세계몰 앱에서 쇼핑 혜택 알림 수신에 동의하고 행사에 참여하면 구매금액의 5%를 SSG머니로 적립해 줘요(최대 5만원).",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-28",
+   "source": "세계일보 2026-12-18 https://www.segye.com/newsView/20261218506341 ; SBS Biz 2026-12-18 https://biz.sbs.co.kr/amp/article/20000353680 ('신세계몰이 내년 1월 17일까지 … 설 선물 세트 사전예약 행사를 진행 … 구매 금액의 5%를 최대 5만원까지 SSG머니로 적립')",
+   "i18n": {
+    "ja": {
+     "title": "旧正月ギフトセット事前予約(5%還元)",
+     "memo": "新世界百貨店の韓牛・果物・健康食品・お茶などのギフトセットを事前予約できます。アプリでショッピング特典のお知らせ受信に同意してイベントに参加すると、購入金額の5%がSSGマネーで還元されます(最大5万ウォン)。"
+    },
+    "en": {
+     "title": "Lunar New Year gift set pre-orders (5% back)",
+     "memo": "Pre-order Shinsegae Department Store gift sets such as Korean beef, fruit, health foods and tea. Agree to shopping benefit alerts in the app and join the event to get 5% of your purchase back as SSG Money (up to ₩50,000)."
+    },
+    "zh": {
+     "title": "春节礼盒预订(返5%)",
+     "memo": "可提前预订新世界百货的韩牛、水果、保健食品、茶等礼盒。在应用中同意接收购物优惠通知并参加活动，可获购买金额5%的SSG Money返还(最高5万韩元)。"
     }
    }
   }
