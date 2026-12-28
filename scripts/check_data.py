@@ -10,6 +10,15 @@ except Exception as e:
     sys.exit(f"FAIL: data.json is not valid JSON: {e}")
 
 cats = {c.get("id") for c in d.get("categories", [])}
+
+def base(host):
+    parts = host.lower().split(".")
+    n = 3 if host.endswith((".co.kr", ".or.kr", ".go.kr")) else 2
+    return ".".join(parts[-n:])
+
+# affiliate links may only point at these networks (add one when a program is approved)
+AFF_HOSTS = ("coupang.com", "linkprice.com", "lpweb.kr")
+store_base = {}
 stores = d.get("stores", [])
 if not stores:
     errors.append("no stores")
@@ -27,6 +36,11 @@ for s in stores:
             errors.append(f"{sid}: {k} is not https")
     if not s.get("web"):
         errors.append(f"{sid}: no web link")
+    else:
+        store_base[sid] = base(urlparse(s["web"]).hostname or "")
+    a = s.get("aff") or ""
+    if a and not (urlparse(a).hostname or "").endswith(AFF_HOSTS):
+        errors.append(f"{sid}: aff link is not on an approved affiliate network")
     if s.get("android") and not re.fullmatch(r"[\w.]+", s["android"]):
         errors.append(f"{sid}: bad android package")
 date = re.compile(r"\d{4}-\d{2}-\d{2}")
@@ -36,6 +50,11 @@ for p in d.get("promos", []):
         errors.append(f"promo {pid}: unknown store {p.get('store')}")
     if urlparse(p.get("url") or "").scheme != "https":
         errors.append(f"promo {pid}: url is not https")
+    elif p.get("store") in store_base and not (urlparse(p["url"]).hostname or "").endswith(store_base[p["store"]]):
+        errors.append(f"promo {pid}: url is not on the mall's official domain ({store_base[p['store']]})")
+    a = p.get("aff") or ""
+    if a and not (urlparse(a).hostname or "").endswith(AFF_HOSTS):
+        errors.append(f"promo {pid}: aff link is not on an approved affiliate network")
     if p.get("basis", "official") not in ("official", "news"):
         errors.append(f"promo {pid}: basis must be official or news")
     if p.get("basis") == "news" and "http" not in (p.get("source") or ""):

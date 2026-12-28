@@ -253,6 +253,28 @@
    }
   },
   {
+   "id": "lotteon",
+   "name": "롯데ON",
+   "cat": "mall",
+   "color": "#e60012",
+   "web": "https://www.lotteon.com",
+   "page": "home",
+   "android": "",
+   "aff": "",
+   "note": "",
+   "i18n": {
+    "ja": {
+     "name": "LOTTE ON"
+    },
+    "en": {
+     "name": "LOTTE ON"
+    },
+    "zh": {
+     "name": "LOTTE ON"
+    }
+   }
+  },
+  {
    "id": "musinsa",
    "name": "무신사",
    "cat": "fashion",
@@ -340,6 +362,28 @@
     },
     "zh": {
      "name": "ABLY"
+    }
+   }
+  },
+  {
+   "id": "wconcept",
+   "name": "W컨셉",
+   "cat": "fashion",
+   "color": "#000000",
+   "web": "https://www.wconcept.co.kr",
+   "page": "home",
+   "android": "",
+   "aff": "",
+   "note": "",
+   "i18n": {
+    "ja": {
+     "name": "W CONCEPT"
+    },
+    "en": {
+     "name": "W CONCEPT"
+    },
+    "zh": {
+     "name": "W CONCEPT"
     }
    }
   },

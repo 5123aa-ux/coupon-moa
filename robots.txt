@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.coupon-moa.workers.dev/sitemap.xml
