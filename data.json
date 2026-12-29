@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "categories": [
   {
    "id": "all",
@@ -710,6 +710,33 @@
     "zh": {
      "title": "春节礼盒预订(返5%)",
      "memo": "可提前预订新世界百货的韩牛、水果、保健食品、茶等礼盒。在应用中同意接收购物优惠通知并参加活动，可获购买金额5%的SSG Money返还(最高5万韩元)。"
+    }
+   }
+  },
+  {
+   "id": "gmarket-2027-01-first-sale",
+   "store": "gmarket",
+   "title": "1월 월첫세일",
+   "url": "https://www.gmarket.co.kr",
+   "start": "2027-01-01",
+   "end": "2027-01-05",
+   "memo": "G마켓이 매월 1일부터 5일까지 여는 정기 세일이에요. 인기 상품 할인과 적립, 할인쿠폰을 제공해요. 이번 달 할인율과 쿠폰 조건은 G마켓 '월첫세일' 배너에서 확인하세요.",
+   "aff": "",
+   "basis": "official",
+   "checked": "2026-12-29",
+   "source": "G마켓 뉴스룸 2026-07-01 https://news.gmarket.com/index.php/blog-detail/?pid=1391 ('G마켓이 매월 1일부터 5일 간 월첫세일을 진행한다') ; G마켓 파트너센터 판매캘린더 https://partner.gmarket.com/ (검색 결과에 보인 내용: '1월 월첫세일 2026.12.18 ~ 2027.01.05', 판매자 모집 기간 포함)",
+   "i18n": {
+    "ja": {
+     "title": "1月「月初セール」",
+     "memo": "Gmarketが毎月1日から5日まで開催する定期セールです。人気商品の割引、ポイント還元、割引クーポンがあります。今月の割引率とクーポン条件はGmarketの「월첫세일」バナーでご確認ください。"
+    },
+    "en": {
+     "title": "January first-of-the-month sale",
+     "memo": "Gmarket's regular sale, held from the 1st to the 5th of every month, with deals on popular items, rewards and discount coupons. Check this month's rates and coupon terms on Gmarket's '월첫세일' banner."
+    },
+    "zh": {
+     "title": "1月“月初促销”",
+     "memo": "Gmarket每月1日至5日举办的定期促销，提供人气商品折扣、积分返还和优惠券。本月折扣率和优惠券条件请查看Gmarket的“월첫세일”横幅。"
     }
    }
   }
