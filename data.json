@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29",
+ "updated": "2026-12-30",
  "categories": [
   {
    "id": "all",
@@ -737,6 +737,33 @@
     "zh": {
      "title": "1月“月初促销”",
      "memo": "Gmarket每月1日至5日举办的定期促销，提供人气商品折扣、积分返还和优惠券。本月折扣率和优惠券条件请查看Gmarket的“월첫세일”横幅。"
+    }
+   }
+  },
+  {
+   "id": "29cm-2026-12-29day",
+   "store": "29cm",
+   "title": "12월 이구데이 (럭키 쿠폰 최대 90%)",
+   "url": "https://www.29cm.co.kr/content/campaign/2026/12/29-day",
+   "start": "2026-12-29",
+   "end": "2026-12-31",
+   "memo": "3일간 여는 연말 행사예요. 최대 90% 럭키 쿠폰(뽑기), 인기 브랜드 30% 혜택, 선착순 딜이 있어요. 쿠폰 조건은 행사 페이지에서 확인하세요.",
+   "aff": "",
+   "basis": "official",
+   "checked": "2026-12-30",
+   "source": "https://www.29cm.co.kr/content/campaign/2026/12/29-day ('이구데이 럭키 쿠폰 최대 90%', '3일 뒤면 사라질 30% 혜택', '3일간 열리는 선착순 딜', 취향 공유 이벤트 기간 ~ 2026.12.31 23:59) ; https://www.29cm.co.kr/content/campaign/2026/12/29-day/teasing ('29일이 오기 전에 미리 챙겨두세요')",
+   "i18n": {
+    "ja": {
+     "title": "12月「29 DAY」(ラッキークーポン最大90%)",
+     "memo": "3日間の年末イベントです。最大90%のラッキークーポン(抽選)、人気ブランド30%特典、先着順ディールがあります。クーポンの条件はイベントページでご確認ください。"
+    },
+    "en": {
+     "title": "December 29 DAY (lucky coupons up to 90%)",
+     "memo": "A three-day year-end event with lucky-draw coupons of up to 90%, 30% offers on popular brands and first-come deals. Check coupon terms on the event page."
+    },
+    "zh": {
+     "title": "12月29 DAY(幸运优惠券最高90%)",
+     "memo": "为期3天的年末活动，有最高90%的幸运优惠券(抽取)、人气品牌30%优惠和先到先得特价。优惠券条件请查看活动页面。"
     }
    }
   }
