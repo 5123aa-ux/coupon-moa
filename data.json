@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2026-12-31",
  "categories": [
   {
    "id": "all",
@@ -716,27 +716,27 @@
   {
    "id": "gmarket-2027-01-first-sale",
    "store": "gmarket",
-   "title": "1월 월첫세일",
+   "title": "1월 월첫세일 (매일 7% 쿠폰)",
    "url": "https://www.gmarket.co.kr",
    "start": "2027-01-01",
    "end": "2027-01-05",
-   "memo": "G마켓이 매월 1일부터 5일까지 여는 정기 세일이에요. 인기 상품 할인과 적립, 할인쿠폰을 제공해요. 이번 달 할인율과 쿠폰 조건은 G마켓 '월첫세일' 배너에서 확인하세요.",
+   "memo": "겨울용품과 뷰티 상품 등 인기 상품 1500개를 할인해요. 구매 금액에 따라 최대 2000원, 1만원, 3만원까지 할인되는 7% 쿠폰 3종을 매일 줘요.",
    "aff": "",
-   "basis": "official",
-   "checked": "2026-12-29",
-   "source": "G마켓 뉴스룸 2026-07-01 https://news.gmarket.com/index.php/blog-detail/?pid=1391 ('G마켓이 매월 1일부터 5일 간 월첫세일을 진행한다') ; G마켓 파트너센터 판매캘린더 https://partner.gmarket.com/ (검색 결과에 보인 내용: '1월 월첫세일 2026.12.18 ~ 2027.01.05', 판매자 모집 기간 포함)",
+   "basis": "news",
+   "checked": "2026-12-31",
+   "source": "뉴스투데이 2026-12-31 https://www.news2day.co.kr/article/20261231500022 ('G마켓은 1월 1일부터 5일간 2027년 첫 월첫세일을 진행한다 … 전용 할인 쿠폰 3종') ; G마켓 뉴스룸 2026-07-01 https://news.gmarket.com/index.php/blog-detail/?pid=1391 ('G마켓이 매월 1일부터 5일 간 월첫세일을 진행한다') ; G마켓 파트너센터 판매캘린더 https://partner.gmarket.com/ (검색 결과에 보인 내용: '1월 월첫세일 2026.12.18 ~ 2027.01.05', 판매자 모집 기간 포함)",
    "i18n": {
     "ja": {
-     "title": "1月「月初セール」",
-     "memo": "Gmarketが毎月1日から5日まで開催する定期セールです。人気商品の割引、ポイント還元、割引クーポンがあります。今月の割引率とクーポン条件はGmarketの「월첫세일」バナーでご確認ください。"
+     "title": "1月「月初セール」(毎日7%クーポン)",
+     "memo": "冬物やコスメなど人気商品1500点を割引。購入金額に応じて最大2000ウォン、1万ウォン、3万ウォン引きになる7%クーポン3種を毎日配布します。"
     },
     "en": {
-     "title": "January first-of-the-month sale",
-     "memo": "Gmarket's regular sale, held from the 1st to the 5th of every month, with deals on popular items, rewards and discount coupons. Check this month's rates and coupon terms on Gmarket's '월첫세일' banner."
+     "title": "January first-of-the-month sale (daily 7% coupons)",
+     "memo": "Deals on 1,500 popular items including winter goods and beauty. Three 7% coupons every day, worth up to ₩2,000, ₩10,000 or ₩30,000 off depending on your order."
     },
     "zh": {
-     "title": "1月“月初促销”",
-     "memo": "Gmarket每月1日至5日举办的定期促销，提供人气商品折扣、积分返还和优惠券。本月折扣率和优惠券条件请查看Gmarket的“월첫세일”横幅。"
+     "title": "1月“月初促销”(每日7%优惠券)",
+     "memo": "冬季用品、美妆等1500款人气商品打折。每天发放3种7%优惠券，按购买金额最高可减2000韩元、1万韩元、3万韩元。"
     }
    }
   },
@@ -764,6 +764,33 @@
     "zh": {
      "title": "12月29 DAY(幸运优惠券最高90%)",
      "memo": "为期3天的年末活动，有最高90%的幸运优惠券(抽取)、人气品牌30%优惠和先到先得特价。优惠券条件请查看活动页面。"
+    }
+   }
+  },
+  {
+   "id": "11st-2027-01-monthly-11",
+   "store": "11st",
+   "title": "1월 월간 십일절 (패션·뷰티 11% 쿠폰)",
+   "url": "https://www.11st.co.kr",
+   "start": "2027-01-01",
+   "end": "2027-01-11",
+   "memo": "새해 첫 월간 십일절이에요. 패션·뷰티 상품을 3만5000원 이상 사면 최대 4000원 할인되는 11% 쿠폰을 줘요. 매일 다른 브랜드 특가와 최대 68% 타임딜도 있어요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2026-12-31",
+   "source": "ZDNet Korea 2026-12-31 https://zdnet.co.kr/view/?no=20261231082611 ; 뉴스핌 2026-12-31 https://www.newspim.com/news/view/20261231000072 ('내년 1월 1일부터 11일까지 … 새해 첫 월간 십일절을 진행한다고 31일 밝혔다')",
+   "i18n": {
+    "ja": {
+     "title": "1月「月刊十一節」(ファッション・コスメ11%クーポン)",
+     "memo": "新年最初の月例セールです。ファッション・コスメを3万5000ウォン以上購入すると最大4000ウォン引きの11%クーポンがもらえます。日替わりブランド特価や最大68%オフのタイムディールもあります。"
+    },
+    "en": {
+     "title": "January Monthly 11 sale (11% fashion & beauty coupon)",
+     "memo": "11st's first monthly sale of the year. Get an 11% coupon (up to ₩4,000 off) for fashion and beauty orders of ₩35,000 or more, plus daily brand specials and time deals up to 68% off."
+    },
+    "zh": {
+     "title": "1月“月度十一节”(时尚美妆11%优惠券)",
+     "memo": "新年首场月度促销。时尚美妆商品满3.5万韩元可用11%优惠券，最高减4000韩元。另有每日品牌特价和最高68%折扣的限时特卖。"
     }
    }
   }
