@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "categories": [
   {
    "id": "all",
@@ -791,6 +791,60 @@
     "zh": {
      "title": "1月“月度十一节”(时尚美妆11%优惠券)",
      "memo": "新年首场月度促销。时尚美妆商品满3.5万韩元可用11%优惠券，最高减4000韩元。另有每日品牌特价和最高68%折扣的限时特卖。"
+    }
+   }
+  },
+  {
+   "id": "shinsegaemall-2027-01-welcome-relay",
+   "store": "shinsegaemall",
+   "title": "웰컴 릴레이 (신세계백화점 상품 10% 쿠폰)",
+   "url": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000025011&domainSiteNo=6005",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "memo": "신세계몰에 로그인만 해도 신세계백화점 상품 전용 10% 쿠폰을 줘요. 혜택 알림을 설정하면 5% 구매 적립도 받을 수 있어요. 쿠폰 조건은 행사 페이지에서 확인하세요.",
+   "aff": "",
+   "basis": "official",
+   "checked": "2027-01-01",
+   "source": "https://event.ssg.com/eventDetail.ssg?nevntId=1000000025011&domainSiteNo=6005 (공식 '신세계몰 웰컴 릴레이', 페이지에 적힌 기간 2027-01-01 ~ 2027-01-31: '신세계백화점 상품 전용 10% 쿠폰 신세계몰에 접속해서 로그인만 해도 증정', '5% 구매 적립 혜택 알림 설정하고 추가 적립')",
+   "i18n": {
+    "ja": {
+     "title": "ウェルカムリレー(新世界百貨店商品10%クーポン)",
+     "memo": "新世界モールにログインするだけで、新世界百貨店の商品に使える10%クーポンがもらえます。特典のお知らせを設定すると5%の購入還元も受けられます。クーポンの条件はイベントページでご確認ください。"
+    },
+    "en": {
+     "title": "Welcome Relay (10% coupon on Shinsegae Department Store items)",
+     "memo": "Just log in to Shinsegae Mall to get a 10% coupon for Shinsegae Department Store items. Turn on benefit alerts to also earn 5% back on purchases. Check coupon terms on the event page."
+    },
+    "zh": {
+     "title": "欢迎接力(新世界百货商品10%优惠券)",
+     "memo": "只需登录新世界购物网站，即可获得新世界百货商品专用10%优惠券。开启优惠通知还可获得5%购物返还。优惠券条件请查看活动页面。"
+    }
+   }
+  },
+  {
+   "id": "wconcept-2027-01-newyear-week",
+   "store": "wconcept",
+   "title": "뉴이어위크 (1~3일 최대 30%)",
+   "url": "https://www.wconcept.co.kr",
+   "start": "2027-01-01",
+   "end": "2027-01-17",
+   "memo": "양의 해를 주제로 한 새해 기획전이에요. 겨울 패션, 키즈, 라이프스타일 상품을 모았어요. 신규 입점 브랜드 최대 30% 할인은 1월 1일부터 3일까지만 해요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2027-01-01",
+   "source": "뉴스핌 2026-12-30 https://newspim.com/news/view/20261230000095 ; 뉴시안 2026-12-31 https://www.newsian.co.kr/news/articleView.html?idxno=104234 ('W컨셉이 내년 1월 1일부터 17일까지 뉴이어위크 기획전을 진행 … 1일부터 3일까지 72시간 동안 … 최대 30% 할인')",
+   "i18n": {
+    "ja": {
+     "title": "NEW YEAR WEEK(1〜3日 最大30%オフ)",
+     "memo": "羊年をテーマにした新年企画展です。冬のファッション、キッズ、ライフスタイル商品を集めました。新規ブランドの最大30%オフは1月1日から3日までです。"
+    },
+    "en": {
+     "title": "NEW YEAR WEEK (up to 30% off, Jan 1–3)",
+     "memo": "A Year of the Sheep collection of winter fashion, kids and lifestyle items. The up-to-30%-off deals on newly added brands run January 1 to 3 only."
+    },
+    "zh": {
+     "title": "NEW YEAR WEEK(1~3日最高30%折扣)",
+     "memo": "以羊年为主题的新年企划，汇集冬季时装、儿童和生活方式商品。新入驻品牌最高30%折扣仅限1月1日至3日。"
     }
    }
   }
