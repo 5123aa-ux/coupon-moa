@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "categories": [
   {
    "id": "all",
@@ -845,6 +845,87 @@
     "zh": {
      "title": "NEW YEAR WEEK(1~3日最高30%折扣)",
      "memo": "以羊年为主题的新年企划，汇集冬季时装、儿童和生活方式商品。新入驻品牌最高30%折扣仅限1月1日至3日。"
+    }
+   }
+  },
+  {
+   "id": "11st-2027-01-ecoupon-mega-day",
+   "store": "11st",
+   "title": "E쿠폰 메가 데이 (외식·카페 최대 49%)",
+   "url": "https://www.11st.co.kr",
+   "start": "2027-01-02",
+   "end": "2027-01-06",
+   "memo": "외식·카페 모바일 상품권을 최대 49% 할인해요. 1월 3일 메가MGC커피, 4일 버거킹, 6일 파스쿠찌처럼 날마다 브랜드가 바뀌어요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2027-01-02",
+   "source": "세계일보 2027-01-02 https://www.segye.com/newsView/20270102501472 ('11번가는 오는 6일까지 E쿠폰 메가 데이를 열고 외식·카페 브랜드 모바일 상품권을 최대 49% 할인 판매')",
+   "i18n": {
+    "ja": {
+     "title": "Eクーポン・メガデー(外食・カフェ最大49%オフ)",
+     "memo": "外食・カフェのモバイル商品券が最大49%オフ。1月3日はMEGA MGC COFFEE、4日はバーガーキング、6日はパスクチなど、日替わりでブランドが変わります。"
+    },
+    "en": {
+     "title": "E-Coupon Mega Day (up to 49% off dining & cafés)",
+     "memo": "Mobile vouchers for restaurants and cafés at up to 49% off. Brands change daily, such as Mega MGC Coffee on January 3, Burger King on the 4th and Pascucci on the 6th."
+    },
+    "zh": {
+     "title": "电子券Mega Day(餐饮咖啡最高49%折扣)",
+     "memo": "餐饮和咖啡品牌电子券最高49%折扣。品牌每天更换，例如1月3日MEGA MGC COFFEE、4日汉堡王、6日Pascucci。"
+    }
+   }
+  },
+  {
+   "id": "lotteon-2027-01-beauty-all-pass",
+   "store": "lotteon",
+   "title": "뷰티올패스 (화장품 최대 83%)",
+   "url": "https://www.lotteon.com",
+   "start": "2027-01-04",
+   "end": "2027-01-13",
+   "memo": "열흘간 화장품을 최대 83% 할인해요. 최대 15% 중복 할인 쿠폰도 있어요. 겨울 보습 제품이 많이 나와요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2027-01-02",
+   "source": "세계일보 2027-01-02 https://www.segye.com/newsView/20270102501472 ('롯데온은 4일부터 13일까지 열흘간 뷰티올패스를 열고 화장품을 최대 83% 할인 … 최대 15% 중복 할인 쿠폰') ; 연합뉴스(네이트 게재) 2027-01-02 https://m.news.nate.com/view/20270102n01577",
+   "i18n": {
+    "ja": {
+     "title": "ビューティーオールパス(コスメ最大83%オフ)",
+     "memo": "10日間、コスメが最大83%オフ。最大15%の重複割引クーポンもあります。冬の保湿アイテムが多数登場します。"
+    },
+    "en": {
+     "title": "Beauty All Pass (cosmetics up to 83% off)",
+     "memo": "Ten days of cosmetics at up to 83% off, plus stackable coupons of up to 15%. Plenty of winter moisturizers are included."
+    },
+    "zh": {
+     "title": "Beauty All Pass(美妆最高83%折扣)",
+     "memo": "为期10天，美妆最高83%折扣，另有最高15%的可叠加优惠券。冬季保湿产品众多。"
+    }
+   }
+  },
+  {
+   "id": "coupang-2027-01-travel-yearend",
+   "store": "coupang",
+   "title": "쿠팡트래블 연말결산 세일",
+   "url": "https://www.coupang.com",
+   "start": "2027-01-02",
+   "end": "2027-01-03",
+   "memo": "지난해 인기 여행상품을 모은 기획전이에요. 숙박은 1박 3만4000원부터, 입장권은 1인 8000원부터예요. 쿠팡의 여행 메뉴에서 볼 수 있어요.",
+   "aff": "",
+   "basis": "news",
+   "checked": "2027-01-02",
+   "source": "세계일보 2027-01-02 https://www.segye.com/newsView/20270102501472 ('3일까지 진행하는 쿠팡트래블의 연말결산 세일 … 숙박시설을 1박에 3만4000원부터, 입장권은 1인당 8000원부터') ; 아이티데일리 https://www.itdaily.kr/news/articleView.html?idxno=244009",
+   "i18n": {
+    "ja": {
+     "title": "Coupang Travel 年末決算セール",
+     "memo": "昨年人気の旅行商品を集めた企画展です。宿泊は1泊3万4000ウォンから、入場券は1人8000ウォンから。Coupangの旅行メニューでご覧ください。"
+    },
+    "en": {
+     "title": "Coupang Travel year-end sale",
+     "memo": "Last year's popular travel deals in one place: stays from ₩34,000 a night and admission tickets from ₩8,000 a person. Find it in Coupang's travel section."
+    },
+    "zh": {
+     "title": "Coupang Travel 年末结算促销",
+     "memo": "汇集去年人气旅游商品。住宿每晚3.4万韩元起，门票每人8000韩元起。可在Coupang的旅游栏目查看。"
     }
    }
   }
